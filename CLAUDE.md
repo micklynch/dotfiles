@@ -54,6 +54,13 @@ Each application directory contains:
 - **Integration**: Prefix key and split bindings mirror the Tmux configuration; optional agent integrations (e.g. `herdr integration install claude`)
 - **Setup**: `mkdir -p ~/.config/herdr && cp herdr/config.toml ~/.config/herdr/config.toml` (see `herdr/README.md`)
 
+#### Rex (`rex/`)
+- **Purpose**: Terminal app with sessions, tabs and panes, scriptable via the `rex` CLI
+- **Key Features**: Lua config (`init.lua`), Ctrl-Space prefix, vim-style pane focus, keybindings migrated from Tmux and Herdr
+- **Integration**: Prefix, split and tab bindings mirror the Tmux and Herdr configurations
+- **Setup**: `mkdir -p ~/.config/rex && cp rex/init.lua ~/.config/rex/init.lua` (see `rex/README.md`)
+- **Claude Guidance**: See `rex/CLAUDE.md`
+
 ## Development Workflow Patterns
 
 ### Typical Development Session

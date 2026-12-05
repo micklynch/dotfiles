@@ -22,5 +22,5 @@ rex.bind("ctrl+space>shift+\\", "pane.split", { direction = "right" })
 rex.bind("ctrl+space>-", "pane.split", { direction = "down" })
 rex.bind("ctrl+space>m", "client.sidebar.toggle")
 
--- Pane zoom (default is shift+cmd+enter)
-rex.bind("super+z", "pane.zoom")
+-- Pane zoom, prefix z like tmux (Rex default is shift+cmd+enter)
+rex.bind("ctrl+space>z", "pane.zoom")

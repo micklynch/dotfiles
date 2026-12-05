@@ -21,7 +21,7 @@ Bindings use `rex.bind(keys, action, opts)`. A prefix chord is written as `"ctrl
 - **Sessions**: `prefix up/down`
 - **Splits**: `prefix |` (right), `prefix -` (down)
 - **Sidebar**: `prefix m`
-- **Zoom**: `super+z` toggles `pane.zoom` (Rex default `shift+cmd+enter` still works)
+- **Zoom**: `prefix z` toggles `pane.zoom` (Rex default `shift+cmd+enter` still works)
 
 ## Common Development Tasks
 

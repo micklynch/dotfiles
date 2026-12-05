@@ -41,7 +41,7 @@ Prefix is `ctrl+space`, matching tmux and Herdr.
 
 | Keys | Action |
 |---|---|
-| `super+z` (`cmd+z`) | Zoom / unzoom the focused pane (Rex default is `shift+cmd+enter`) |
+| `prefix z` | Zoom / unzoom the focused pane, like tmux (Rex default is `shift+cmd+enter`) |
 
 ## Not in this repo
 

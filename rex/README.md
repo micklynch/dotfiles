@@ -37,6 +37,12 @@ Prefix is `ctrl+space`, matching tmux and Herdr.
 | `prefix -` | Split down |
 | `prefix m` | Toggle sidebar |
 
+### Other
+
+| Keys | Action |
+|---|---|
+| `super+z` (`cmd+z`) | Zoom / unzoom the focused pane (Rex default is `shift+cmd+enter`) |
+
 ## Not in this repo
 
 `~/Library/Application Support/rex/` holds runtime state (server socket, host ID, SSH and terminal state). It is machine-specific and is not tracked.

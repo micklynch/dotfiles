@@ -21,3 +21,6 @@ rex.bind("ctrl+space>down", "session.next")
 rex.bind("ctrl+space>shift+\\", "pane.split", { direction = "right" })
 rex.bind("ctrl+space>-", "pane.split", { direction = "down" })
 rex.bind("ctrl+space>m", "client.sidebar.toggle")
+
+-- Pane zoom (default is shift+cmd+enter)
+rex.bind("super+z", "pane.zoom")

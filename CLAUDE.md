@@ -61,6 +61,13 @@ Each application directory contains:
 - **Setup**: `mkdir -p ~/.config/rex && cp rex/init.lua ~/.config/rex/init.lua` (see `rex/README.md`)
 - **Claude Guidance**: See `rex/CLAUDE.md`
 
+#### Yazi (`yazi/`)
+- **Purpose**: Fast terminal file manager (Rust), used alongside Midnight Commander
+- **Key Features**: Default settings; `y` shell wrapper that changes the shell's directory on quit
+- **Integration**: Wrapper sourced from `~/.zshrc`; `flavors/` mirrors `~/.config/yazi/flavors/`
+- **Setup**: `source ~/.dotfiles/yazi/yazi.zsh` in `~/.zshrc` (see `yazi/README.md`)
+- **Claude Guidance**: See `yazi/CLAUDE.md`
+
 ## Development Workflow Patterns
 
 ### Typical Development Session
